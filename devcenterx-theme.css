@@ -240,3 +240,45 @@ body *:not(.spinner):not(.loading-spinner):not([class*="spin"])::after {
   --transition-fast: all 150ms ease !important;
   --transition-slow: all 700ms ease !important;
 }
+
+/* Copper details: frames, rules, badges and icon tiles. Red stays the main action color. */
+:root {
+  --dcx-copper-ink: var(--dcx-copper-deep);
+  --dcx-copper-line: color-mix(in srgb, var(--dcx-copper-deep) 58%, transparent);
+  --dcx-copper-soft: color-mix(in srgb, var(--dcx-copper-deep) 10%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dcx-copper-ink: var(--dcx-copper);
+    --dcx-copper-line: color-mix(in srgb, var(--dcx-copper) 55%, transparent);
+    --dcx-copper-soft: color-mix(in srgb, var(--dcx-copper) 12%, transparent);
+  }
+}
+h1, h2 {
+  text-decoration: underline !important;
+  text-decoration-color: var(--dcx-copper-ink) !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 8px !important;
+}
+.sidebar {
+  border-right: 1px solid var(--dcx-copper-line) !important;
+}
+.welcome-icon, .section-icon, .label-icon, .user-info-emoji {
+  border: 1px solid var(--dcx-copper-line) !important;
+  border-radius: 10px !important;
+  color: var(--dcx-copper-ink) !important;
+  background-color: var(--dcx-copper-soft) !important;
+}
+.suggestion-btn {
+  border-left: 2px solid var(--dcx-copper-line) !important;
+}
+.suggestion-btn:hover, .action-btn:hover {
+  border-color: var(--dcx-copper-ink) !important;
+}
+.preview-title {
+  border-bottom: 1px solid var(--dcx-copper-line) !important;
+}
+input:focus, textarea:focus, select:focus {
+  border-color: var(--dcx-copper-ink) !important;
+  box-shadow: 0 0 0 3px var(--dcx-copper-soft) !important;
+}
