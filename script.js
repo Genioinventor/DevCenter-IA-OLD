@@ -3143,22 +3143,22 @@ function renderAiConfigPanelByType() {
         if (!mensajesPanel) {
             mensajesPanel = document.createElement('div');
             mensajesPanel.id = 'mensajesConfigPanel';
-            mensajesPanel.style.background = 'linear-gradient(135deg, #1a237e 0%, #0ff1ce 100%)';
+            mensajesPanel.style.background = 'linear-gradient(135deg, #174f84 0%, #1f66a8 100%)';
             mensajesPanel.style.border = '2px solid var(--accent)';
             mensajesPanel.style.borderRadius = '12px';
             mensajesPanel.style.padding = '1.2rem 1rem 1rem 1rem';
             mensajesPanel.style.marginBottom = '1.2rem';
             mensajesPanel.style.color = '#fff';
-            mensajesPanel.style.boxShadow = '0 2px 16px 0 rgba(59,130,246,0.13)';
+            mensajesPanel.style.boxShadow = '0 2px 16px 0 rgba(109, 184, 255, 0.13)';
             mensajesPanel.innerHTML = `
-                <h4 style="margin-bottom:0.7rem;color:#fff;font-size:1.12em;text-shadow:0 0 8px #0ff1ce;">💬 Configuración de mensajes por chat</h4>
+                <h4 style="margin-bottom:0.7rem;color:#fff;font-size:1.12em;text-shadow:0 0 8px #1f66a8;">💬 Configuración de mensajes por chat</h4>
                 <div style="display:flex;align-items:center;gap:0.7em;">
-                    <label style="color:#e0e0e0;font-size:1em;font-weight:500;">
+                    <label style="color:#e5e9ee;font-size:1em;font-weight:500;">
                         Máximo de mensajes por chat:
                     </label>
-                    <input type="number" id="maxMessagesPerChat" min="1" max="1000" value="${getMaxMessagesPerChat()}" style="border-radius:8px;border:1.5px solid #0ff1ce;padding:0.4em 0.8em;width:90px;font-size:1em;background:#101c2c;color:#0ff1ce;font-weight:bold;box-shadow:0 0 8px #0ff1ce44;">
+                    <input type="number" id="maxMessagesPerChat" min="1" max="1000" value="${getMaxMessagesPerChat()}" style="border-radius:8px;border:1.5px solid #1f66a8;padding:0.4em 0.8em;width:90px;font-size:1em;background:#111823;color:#1f66a8;font-weight:bold;box-shadow:0 0 8px #1f66a8;">
                 </div>
-                <div id="mensajesConfigInfo" style="margin-top:0.7em;font-size:0.97em;color:#e0e0e0;opacity:0.85;">
+                <div id="mensajesConfigInfo" style="margin-top:0.7em;font-size:0.97em;color:#e5e9ee;opacity:0.85;">
                     Limita la cantidad de mensajes visibles por chat. Los mensajes más antiguos se ocultarán automáticamente.
                 </div>
             `;
@@ -3329,7 +3329,7 @@ async function copyMessage(messageId) {
                     <polyline points="20,6 9,17 4,12"></polyline>
                 </svg>
             `;
-            button.style.color = '#22c55e';
+            button.style.color = '#1f66a8';
             setTimeout(() => {
                 button.innerHTML = originalHTML;
                 button.style.color = '';
@@ -3382,7 +3382,7 @@ async function shareMessage(messageId) {
                     <polyline points="20,6 9,17 4,12"></polyline>
                 </svg>
             `;
-            button.style.color = '#3b82f6';
+            button.style.color = '#6db8ff';
             setTimeout(() => {
                 button.innerHTML = originalHTML;
                 button.style.color = '';
@@ -3492,7 +3492,7 @@ async function listenMessage(messageId) {
                 <rect x="14" y="4" width="4" height="16"></rect>
             </svg>
         `;
-        button.style.color = '#ef4444';
+        button.style.color = '#ff6257';
 
         // 🔹 mostrar stop al iniciar
         toggleStopButton(button);

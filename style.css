@@ -7,38 +7,38 @@
 
 :root {
     /* Colores base mejorados */
-    --bg-primary: radial-gradient(ellipse at center, #0f0f23 0%, #000000 70%);
-    --bg-secondary: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
-    --bg-tertiary: linear-gradient(135deg, #1a1a1a 0%, #2a2a3a 100%);
-    --bg-glass: rgba(26, 26, 26, 0.7);
-    --bg-glass-hover: rgba(59, 130, 246, 0.1);
+    --bg-primary: radial-gradient(ellipse at center, #111823 0%, #000000 70%);
+    --bg-secondary: linear-gradient(135deg, #0a0f16 0%, #192331 50%, #192331 100%);
+    --bg-tertiary: linear-gradient(135deg, #111823 0%, #192331 100%);
+    --bg-glass: rgba(17, 24, 35, 0.7);
+    --bg-glass-hover: rgba(109, 184, 255, 0.1);
 
     /* Texto */
     --text-primary: #ffffff;
-    --text-secondary: #b4b4b4;
-    --text-muted: #6b7280;
+    --text-secondary: #d5dce4;
+    --text-muted: #4a5767;
 
     /* Acentos mejorados */
-    --accent: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #06b6d4 100%);
-    --accent-solid: #3b82f6;
-    --accent-hover: linear-gradient(135deg, #2563eb 0%, #7c3aed 50%, #0891b2 100%);
-    --accent-light: rgba(59, 130, 246, 0.1);
+    --accent: linear-gradient(135deg, #6db8ff 0%, #6db8ff 50%, #1f66a8 100%);
+    --accent-solid: #6db8ff;
+    --accent-hover: linear-gradient(135deg, #1f66a8 0%, #6db8ff 50%, #1f66a8 100%);
+    --accent-light: rgba(109, 184, 255, 0.1);
 
     /* Estados */
-    --success: linear-gradient(135deg, #10b981 0%, #059669 100%);
-    --error: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
-    --warning: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    --success: linear-gradient(135deg, #1f66a8 0%, #1f66a8 100%);
+    --error: linear-gradient(135deg, #ff6257 0%, #b3261e 100%);
+    --warning: linear-gradient(135deg, #8a5a3e 0%, #8a5a3e 100%);
 
     /* Bordes */
     --border: rgba(255, 255, 255, 0.1);
-    --border-bright: rgba(59, 130, 246, 0.3);
+    --border-bright: rgba(109, 184, 255, 0.3);
 
     /* Sombras mejoradas */
     --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
     --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.4);
     --shadow-xl: 0 25px 50px rgba(0, 0, 0, 0.5);
-    --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.3);
-    --shadow-glow-error: 0 0 20px rgba(239, 68, 68, 0.3);
+    --shadow-glow: 0 0 20px rgba(109, 184, 255, 0.3);
+    --shadow-glow-error: 0 0 20px rgba(255, 98, 87, 0.3);
 
     /* Bordes redondeados */
     --border-radius: 16px;
@@ -56,67 +56,67 @@
 @media (prefers-color-scheme: light) {
     :root {
         /* Fondos para tema claro */
-        --bg-primary: radial-gradient(ellipse at center, #f8fafc 0%, #ffffff 100%);
-        --bg-secondary: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
-        --bg-tertiary: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+        --bg-primary: radial-gradient(ellipse at center, #fbfcfe 0%, #ffffff 100%);
+        --bg-secondary: linear-gradient(135deg, #fbfcfe 0%, #e5e9ee 100%);
+        --bg-tertiary: linear-gradient(135deg, #e5e9ee 0%, #fbfcfe 100%);
         --bg-glass: rgba(255, 255, 255, 0.85);
-        --bg-glass-hover: rgba(59, 130, 246, 0.07);
+        --bg-glass-hover: rgba(109, 184, 255, 0.07);
 
         /* Texto para tema claro */
-        --text-primary: #1e293b;
-        --text-secondary: #475569;
-        --text-muted: #64748b;
+        --text-primary: #192331;
+        --text-secondary: #4a5767;
+        --text-muted: #4a5767;
 
         /* Acentos ajustados para tema claro */
-        --accent: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #06b6d4 100%);
-        --accent-solid: #3b82f6;
-        --accent-hover: linear-gradient(135deg, #2563eb 0%, #7c3aed 50%, #0891b2 100%);
-        --accent-light: rgba(59, 130, 246, 0.08);
+        --accent: linear-gradient(135deg, #6db8ff 0%, #6db8ff 50%, #1f66a8 100%);
+        --accent-solid: #6db8ff;
+        --accent-hover: linear-gradient(135deg, #1f66a8 0%, #6db8ff 50%, #1f66a8 100%);
+        --accent-light: rgba(109, 184, 255, 0.08);
 
         /* Estados para tema claro */
-        --success: linear-gradient(135deg, #10b981 0%, #059669 100%);
-        --error: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
-        --warning: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        --success: linear-gradient(135deg, #1f66a8 0%, #1f66a8 100%);
+        --error: linear-gradient(135deg, #ff6257 0%, #b3261e 100%);
+        --warning: linear-gradient(135deg, #8a5a3e 0%, #8a5a3e 100%);
 
         /* Bordes para tema claro */
-        --border: rgba(148, 163, 184, 0.25);
-        --border-bright: rgba(59, 130, 246, 0.25);
+        --border: rgba(154, 166, 182, 0.25);
+        --border-bright: rgba(109, 184, 255, 0.25);
 
         /* Sombras más suaves para tema claro */
-        --shadow: 0 4px 20px rgba(148, 163, 184, 0.18);
-        --shadow-lg: 0 20px 40px rgba(148, 163, 184, 0.22);
-        --shadow-xl: 0 25px 50px rgba(148, 163, 184, 0.28);
-        --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.18);
-        --shadow-glow-error: 0 0 20px rgba(239, 68, 68, 0.18);
+        --shadow: 0 4px 20px rgba(154, 166, 182, 0.18);
+        --shadow-lg: 0 20px 40px rgba(154, 166, 182, 0.22);
+        --shadow-xl: 0 25px 50px rgba(154, 166, 182, 0.28);
+        --shadow-glow: 0 0 20px rgba(109, 184, 255, 0.18);
+        --shadow-glow-error: 0 0 20px rgba(255, 98, 87, 0.18);
     }
 
     /* Efectos de fondo ajustados para tema claro */
     body::before {
         background:
-            radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.03) 0%, transparent 50%),
-            radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.03) 0%, transparent 50%),
-            radial-gradient(circle at 40% 40%, rgba(6, 182, 212, 0.02) 0%, transparent 50%);
+            radial-gradient(circle at 20% 80%, rgba(109, 184, 255, 0.03) 0%, transparent 50%),
+            radial-gradient(circle at 80% 20%, rgba(109, 184, 255, 0.03) 0%, transparent 50%),
+            radial-gradient(circle at 40% 40%, rgba(31, 102, 168, 0.02) 0%, transparent 50%);
     }
 
     /* Ajustes específicos para elementos con fondos especiales en tema claro */
     .message-text code {
-        background: rgba(148, 163, 184, 0.13);
-        color: #334155;
+        background: rgba(154, 166, 182, 0.13);
+        color: #273140;
     }
 
     .message-text pre {
-        background: rgba(148, 163, 184, 0.13);
-        color: #334155;
+        background: rgba(154, 166, 182, 0.13);
+        color: #273140;
     }
 
     .message-text blockquote {
-        border-left: 4px solid #cbd5e1;
-        color: #64748b;
-        background: rgba(148, 163, 184, 0.08);
+        border-left: 4px solid #d5dce4;
+        color: #4a5767;
+        background: rgba(154, 166, 182, 0.08);
     }
 
     .message-text hr {
-        border-top: 1px solid #cbd5e1;
+        border-top: 1px solid #d5dce4;
     }
 
     .suggestion-btn {
@@ -191,9 +191,9 @@ body::before {
     width: 100%;
     height: 100%;
     background:
-        radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.05) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.05) 0%, transparent 50%),
-        radial-gradient(circle at 40% 40%, rgba(6, 182, 212, 0.03) 0%, transparent 50%);
+        radial-gradient(circle at 20% 80%, rgba(109, 184, 255, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(109, 184, 255, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(31, 102, 168, 0.03) 0%, transparent 50%);
     pointer-events: none;
     z-index: -1;
     animation: backgroundShift 20s ease-in-out infinite;
@@ -343,7 +343,7 @@ body::before {
 .new-chat-btn:hover {
     background: var(--accent-hover);
     transform: scale(1.1) rotate(5deg);
-    box-shadow: 0 0 30px rgba(59, 130, 246, 0.6);
+    box-shadow: 0 0 30px rgba(109, 184, 255, 0.6);
     animation: pulseEpic 1s infinite;
 }
 
@@ -396,7 +396,7 @@ body::before {
     left: -100%;
     width: 100%;
     height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+    background: linear-gradient(90deg, transparent, rgba(109, 184, 255, 0.1), transparent);
     animation: shimmer 2s infinite;
 }
 
@@ -436,7 +436,7 @@ body::before {
 .close-btn:hover {
     background: var(--border);
     transform: scale(1.05);
-    box-shadow: 0 0 12px rgba(239, 68, 68, 0.3);
+    box-shadow: 0 0 12px rgba(255, 98, 87, 0.3);
 }
 
 .sidebar-content {
@@ -476,7 +476,7 @@ body::before {
     left: -100%;
     width: 100%;
     height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.2), transparent);
+    background: linear-gradient(90deg, transparent, rgba(109, 184, 255, 0.2), transparent);
     transition: left 0.5s ease;
 }
 
@@ -488,7 +488,7 @@ body::before {
     border-color: var(--accent);
     background: var(--border);
     transform: translateX(10px) scale(1.02);
-    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+    box-shadow: 0 0 20px rgba(109, 184, 255, 0.3);
     animation: glowEpic 2s infinite;
 }
 
@@ -500,7 +500,7 @@ body::before {
 .chat-item.active {
     border-color: var(--accent);
     background: var(--bg-tertiary);
-    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+    box-shadow: 0 0 15px rgba(109, 184, 255, 0.5);
 }
 
 .chat-item-content {
@@ -637,7 +637,7 @@ body::before {
     left: -50%;
     width: 200%;
     height: 200%;
-    background: conic-gradient(from 0deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+    background: conic-gradient(from 0deg, transparent, rgba(109, 184, 255, 0.1), transparent);
     animation: rotate 4s linear infinite;
     opacity: 0.7;
 }
@@ -649,7 +649,7 @@ body::before {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, transparent, rgba(59, 130, 246, 0.05), transparent);
+    background: linear-gradient(45deg, transparent, rgba(109, 184, 255, 0.05), transparent);
     animation: shimmer 3s ease-in-out infinite;
 }
 
@@ -730,13 +730,13 @@ body::before {
 }
 
 .message-text a {
-    color: #4285f4;
+    color: #6db8ff;
     text-decoration: underline;
     transition: color 0.2s ease;
 }
 
 .message-text a:hover {
-    color: #3367d6;
+    color: #1f66a8;
     text-decoration: none;
 }
 
@@ -938,7 +938,7 @@ body::before {
 #messageInput:focus {
     outline: none;
     border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    box-shadow: 0 0 0 3px rgba(109, 184, 255, 0.15);
     background: var(--bg-secondary);
 }
 
@@ -1114,7 +1114,7 @@ body::before {
     position: fixed;
     bottom: 100px;
     left: 1rem;
-    background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(59, 130, 246, 0.1) 100%);
+    background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(109, 184, 255, 0.1) 100%);
     border: 1px solid var(--accent);
     border-radius: 12px;
     padding: 1.2rem;
@@ -1149,7 +1149,7 @@ body::before {
     background: var(--accent);
     border-radius: 50%;
     animation: typingDots 1.6s infinite;
-    box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+    box-shadow: 0 2px 4px rgba(109, 184, 255, 0.3);
 }
 
 .typing-indicator span:nth-child(2) {
@@ -1191,7 +1191,7 @@ body::before {
     }
 
     50% {
-        box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3);
+        box-shadow: 0 8px 32px rgba(109, 184, 255, 0.3);
     }
 }
 
@@ -1233,7 +1233,7 @@ body::before {
 
 .edit-input:focus {
     outline: none;
-    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    box-shadow: 0 0 0 2px rgba(109, 184, 255, 0.2);
 }
 
 /* User Info Button */
@@ -1262,7 +1262,7 @@ body::before {
     color: var(--text-primary);
     opacity: 1;
     transform: scale(1.05);
-    box-shadow: 0 0 12px rgba(59, 130, 246, 0.3);
+    box-shadow: 0 0 12px rgba(109, 184, 255, 0.3);
 }
 
 .user-info-emoji {
@@ -1300,7 +1300,7 @@ body::before {
 }
 
 .user-info-modal-content {
-    background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(20, 20, 30, 0.95) 100%);
+    background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(17, 24, 35, 0.95) 100%);
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
     padding: 0;
@@ -1309,7 +1309,7 @@ body::before {
     width: 100%;
     max-height: 90vh;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5),
-        0 8px 32px rgba(124, 58, 237, 0.2);
+        0 8px 32px rgba(109, 184, 255, 0.2);
     color: var(--text-primary);
     overflow: hidden;
     animation: modalSlideIn 0.3s ease-out;
@@ -1329,7 +1329,7 @@ body::before {
 
 /* Header del modal */
 .modal-header {
-    background: linear-gradient(135deg, var(--accent) 0%, #8b5cf6 100%);
+    background: linear-gradient(135deg, var(--accent) 0%, #6db8ff 100%);
     padding: 1.5rem 2rem;
     text-align: center;
     position: relative;
@@ -1383,7 +1383,7 @@ body::before {
 
 .settings-section:hover {
     background: rgba(255, 255, 255, 0.05);
-    border-color: rgba(124, 58, 237, 0.3);
+    border-color: rgba(109, 184, 255, 0.3);
     transform: translateY(-1px);
 }
 
@@ -1467,8 +1467,8 @@ body::before {
 .user-info-modal-content textarea:focus {
     outline: none;
     border-color: var(--accent);
-    background: rgba(124, 58, 237, 0.1);
-    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2);
+    background: rgba(109, 184, 255, 0.1);
+    box-shadow: 0 0 0 3px rgba(109, 184, 255, 0.2);
     transform: translateY(-1px);
 }
 
@@ -1501,7 +1501,7 @@ body::before {
 
 /* Estilos para las opciones del dropdown - Compatibilidad mejorada */
 .user-info-modal-content select option {
-    background-color: #1a1a2e;
+    background-color: #192331;
     color: var(--text-primary);
     padding: 0.5rem;
 }
@@ -1559,15 +1559,15 @@ body::before {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--accent) 0%, #8b5cf6 100%);
+    background: linear-gradient(135deg, var(--accent) 0%, #6db8ff 100%);
     color: white;
-    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+    box-shadow: 0 4px 15px rgba(109, 184, 255, 0.4);
 }
 
 .btn-primary:hover {
-    background: linear-gradient(135deg, #8b5cf6 0%, var(--accent) 100%);
+    background: linear-gradient(135deg, #6db8ff 0%, var(--accent) 100%);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.6);
+    box-shadow: 0 6px 20px rgba(109, 184, 255, 0.6);
 }
 
 .btn-secondary {
@@ -1739,7 +1739,7 @@ body::before {
     flex-direction: column;
     gap: 0.5rem;
     position: relative;
-    box-shadow: 0 2px 8px 0 rgba(59, 130, 246, 0.08);
+    box-shadow: 0 2px 8px 0 rgba(109, 184, 255, 0.08);
 }
 
 .ai-item.selected {
@@ -1748,8 +1748,8 @@ body::before {
 }
 
 .ai-limits {
-    background: rgba(59, 130, 246, 0.1);
-    border: 1px solid rgba(59, 130, 246, 0.2);
+    background: rgba(109, 184, 255, 0.1);
+    border: 1px solid rgba(109, 184, 255, 0.2);
     border-radius: 6px;
     padding: 0.5rem 0.75rem;
     margin: 0.25rem 0;
@@ -1762,7 +1762,7 @@ body::before {
 }
 
 .ai-description {
-    background: rgba(160, 160, 160, 0.1);
+    background: rgba(154, 166, 182, 0.1);
     border-left: 3px solid var(--text-secondary);
     padding: 0.5rem 0.75rem;
     margin: 0.25rem 0;
@@ -1806,7 +1806,7 @@ body::before {
     color: white;
     padding: 0.75rem 1rem;
     border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+    box-shadow: 0 4px 12px rgba(109, 184, 255, 0.4);
     z-index: 1000;
     font-size: 0.9rem;
     font-weight: 500;
@@ -1859,7 +1859,7 @@ body::before {
 }
 
 .ai-item-remove:hover {
-    background: #b91c1c;
+    background: #b3261e;
 }
 
 .ai-item label {
@@ -2361,17 +2361,17 @@ body::before {
 
     50% {
         transform: scale(1.1);
-        box-shadow: 0 0 30px rgba(59, 130, 246, 0.6);
+        box-shadow: 0 0 30px rgba(109, 184, 255, 0.6);
     }
 }
 
 @keyframes glowEpic {
     0% {
-        box-shadow: 0 0 5px rgba(59, 130, 246, 0.2);
+        box-shadow: 0 0 5px rgba(109, 184, 255, 0.2);
     }
 
     100% {
-        box-shadow: 0 0 30px rgba(59, 130, 246, 0.8), 0 0 60px rgba(59, 130, 246, 0.4);
+        box-shadow: 0 0 30px rgba(109, 184, 255, 0.8), 0 0 60px rgba(109, 184, 255, 0.4);
     }
 }
 
@@ -2441,7 +2441,7 @@ body::before {
 /* Botón Reenviar - Verde con efecto éxito */
 .action-btn[onclick*="retryGenerateMessage"] {
     background: var(--success) !important;
-    border: 1px solid rgba(16, 185, 129, 0.3) !important;
+    border: 1px solid rgba(31, 102, 168, 0.3) !important;
     color: white !important;
     font-weight: 600;
     border-radius: var(--border-radius-sm);
@@ -2453,7 +2453,7 @@ body::before {
 }
 
 .action-btn[onclick*="retryGenerateMessage"]:hover {
-    box-shadow: 0 0 25px rgba(16, 185, 129, 0.5), 0 8px 25px rgba(16, 185, 129, 0.3) !important;
+    box-shadow: 0 0 25px rgba(31, 102, 168, 0.5), 0 8px 25px rgba(31, 102, 168, 0.3) !important;
     transform: translateY(-3px) scale(1.05) !important;
     animation: successPulse 0.6s ease-in-out;
 }
@@ -2482,12 +2482,12 @@ body::before {
     0%,
     100% {
         transform: translateY(-3px) scale(1.05);
-        box-shadow: 0 0 25px rgba(16, 185, 129, 0.5), 0 8px 25px rgba(16, 185, 129, 0.3);
+        box-shadow: 0 0 25px rgba(31, 102, 168, 0.5), 0 8px 25px rgba(31, 102, 168, 0.3);
     }
 
     50% {
         transform: translateY(-5px) scale(1.08);
-        box-shadow: 0 0 35px rgba(16, 185, 129, 0.7), 0 12px 30px rgba(16, 185, 129, 0.4);
+        box-shadow: 0 0 35px rgba(31, 102, 168, 0.7), 0 12px 30px rgba(31, 102, 168, 0.4);
     }
 }
 
@@ -2572,23 +2572,23 @@ body::before {
 }
 
 .message-action-btn.copy-btn:hover {
-    background: rgba(34, 197, 94, 0.1);
-    color: #22c55e;
+    background: rgba(31, 102, 168, 0.1);
+    color: #1f66a8;
 }
 
 .message-action-btn.share-btn:hover {
-    background: rgba(59, 130, 246, 0.1);
+    background: rgba(109, 184, 255, 0.1);
     color: var(--accent-solid);
 }
 
 .message-action-btn.listen-btn:hover {
-    background: rgba(168, 85, 247, 0.1);
-    color: #a855f7;
+    background: rgba(109, 184, 255, 0.1);
+    color: #6db8ff;
 }
 
 .message-action-btn.regenerate-btn:hover {
-    background: rgba(245, 158, 11, 0.1);
-    color: #f59e0b;
+    background: rgba(138, 90, 62, 0.1);
+    color: #8a5a3e;
 }
 
 /* Animación de rotación para el botón de regenerar */
@@ -2990,11 +2990,11 @@ body::before {
 /* Tema claro para el modal de aviso */
 @media (prefers-color-scheme: light) {
     .aviso-overlay {
-        background: rgba(148, 163, 184, 0.8);
+        background: rgba(154, 166, 182, 0.8);
     }
 
     .aviso-content {
-        box-shadow: 0 25px 50px rgba(148, 163, 184, 0.4);
+        box-shadow: 0 25px 50px rgba(154, 166, 182, 0.4);
     }
 
     .aviso-body {
